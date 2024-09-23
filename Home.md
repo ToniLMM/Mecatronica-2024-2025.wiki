@@ -13,6 +13,5 @@ Estos 2 primeros dias de aprendizaje de inkscape hemos aprendido sobre como hace
 
 ![image](https://github.com/user-attachments/assets/d5cacaa9-1a17-41f8-b674-1b6ba279dd0b)
 
-![image](https://github.com/user-attachments/assets/982d0b08-717e-4233-8d00-cee19602ebcc)
-
+![image](https://github.com/user-attachments/assets/cb17551a-04b3-43b9-aaac-8c6163cc300c)
 
