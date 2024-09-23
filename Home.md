@@ -10,5 +10,9 @@ Estos 2 primeros dias de aprendizaje de inkscape hemos aprendido sobre como hace
 ![Screenshot from 2024-09-18 14-38-52](https://github.com/user-attachments/assets/eb8791c5-e228-4cae-b9f7-b028a318b217)
 
 ## Día 3 inkscape
+
 ![image](https://github.com/user-attachments/assets/d5cacaa9-1a17-41f8-b674-1b6ba279dd0b)
+
+![image](https://github.com/user-attachments/assets/982d0b08-717e-4233-8d00-cee19602ebcc)
+
 
