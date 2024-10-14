@@ -22,6 +22,9 @@ Estos 2 primeros dias de aprendizaje de inkscape hemos aprendido sobre como hace
 
 ![Screenshot from 2024-10-02 13-50-54](https://github.com/user-attachments/assets/be96b46e-3220-43eb-bfcd-b29e21bbaee7)
 
-
 ![Screenshot from 2024-10-02 14-38-17](https://github.com/user-attachments/assets/b662397f-8df0-4b7d-8c92-b2232512595c)
 
+## Día 6-7: FreeCad
+![Screenshot from 2024-10-09 13-34-27](https://github.com/user-attachments/assets/9a679673-5e0d-4ed2-bdc5-bebb1f7d9ca7)
+
+![image](https://github.com/user-attachments/assets/49d5030a-f865-48a5-80d6-baaac9b835bf)
