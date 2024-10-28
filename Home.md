@@ -53,3 +53,4 @@ Solución de alimentación:
 
 ![image](https://github.com/user-attachments/assets/dc66fb53-5540-40f6-8842-114b01a092ec)
 
+![image](https://github.com/user-attachments/assets/4c956f30-c68e-4d9b-8354-8df39021f51f)
