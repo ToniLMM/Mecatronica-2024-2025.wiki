@@ -42,3 +42,12 @@ Día 11: Tutorial de Kicad
 Errores:
 
 ![image](https://github.com/user-attachments/assets/771c11dd-bcd2-4229-8192-699280ee4095)
+
+Solución de alimentación:
+
+![image](https://github.com/user-attachments/assets/788d8d82-83a2-43cd-bfa4-2e18e1cf8352)
+
+![image](https://github.com/user-attachments/assets/a8e01286-df4f-474e-babc-59ee58964c8b)
+
+![image](https://github.com/user-attachments/assets/cbc2fb29-804f-4bca-a356-868f5430c144)
+
