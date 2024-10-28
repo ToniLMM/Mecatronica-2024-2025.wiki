@@ -36,3 +36,5 @@ Día 8-9-10: Garras
 ![image](https://github.com/user-attachments/assets/b0637039-09b2-4e3d-af03-c5f36216f15b)
 
 Día 11: Tutorial de Kicad
+
+![image](https://github.com/user-attachments/assets/9c5cd545-ec92-4a37-b70f-4b641b91efb5)
