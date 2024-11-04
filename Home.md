@@ -89,3 +89,6 @@ Día 13: FPGAs Libres. Icestudio
 
 ![image](https://github.com/user-attachments/assets/0ee04760-7e2e-4cd2-94d8-37f303c3ee30)
 
+![image](https://github.com/user-attachments/assets/1eabceb2-ac82-4120-8b9c-7f96d96be729)
+
+
