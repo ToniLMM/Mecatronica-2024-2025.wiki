@@ -60,3 +60,7 @@ Día 12: Icestudio
 ![WhatsApp Image 2024-10-30 at 13 37 23(1)](https://github.com/user-attachments/assets/7c90d92b-dcd6-46bd-a46a-a45d1d1e32ed)
 
 ![WhatsApp Image 2024-10-30 at 13 37 23](https://github.com/user-attachments/assets/59a83a21-7b67-40f6-9208-e8f378f39227)
+
+Día 13: FPGAs Libres. Icestudio
+
+![image](https://github.com/user-attachments/assets/9435d9e3-ac3d-4f38-929e-79273e97f128)
