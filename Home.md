@@ -64,3 +64,10 @@ Día 12: Icestudio
 Día 13: FPGAs Libres. Icestudio
 
 ![image](https://github.com/user-attachments/assets/9435d9e3-ac3d-4f38-929e-79273e97f128)
+
+![image](https://github.com/user-attachments/assets/3922aaf4-5c2c-4875-8929-8293fb337fc3)
+
+![WhatsApp Image 2024-11-04 at 13 52 48](https://github.com/user-attachments/assets/45af34bd-c48b-49fc-820c-bb4a00e99a4f)
+
+![image](https://github.com/user-attachments/assets/f1fc554a-d996-409d-96a8-dfc161b1c1f9)
+
